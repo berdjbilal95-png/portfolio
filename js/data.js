@@ -85,10 +85,10 @@ window.PORTFOLIO = {
       id: "E5-05",
       exam: "e5",
       category: "systeme",
-      title: "Mission Apache : intranet",
-      summary: "Mise en place d'un intranet hébergé sur un serveur web Apache.",
-      tags: ["Apache", "Serveur web", "Intranet", "HTTP"],
-      docs: [{ label: "Compte rendu Apache / Intranet", file: "docs/e5-05-apache-intranet.docx", type: "DOCX" }]
+      title: "Partage SMB et accès SSH sécurisés",
+      summary: "Déploiement d'un serveur Windows offrant un partage de fichiers SMB et un accès d'administration SSH, tests de robustesse depuis Kali Linux puis durcissement de la configuration.",
+      tags: ["SMB", "SSH", "Windows", "Kali Linux", "Durcissement"],
+      docs: [{ label: "Compte rendu : partage SMB et accès SSH", file: "docs/e5-05-partage-smb-acces-ssh.pdf", type: "PDF" }]
     },
     {
       id: "E5-06",
@@ -115,10 +115,7 @@ window.PORTFOLIO = {
         ],
         resultats: "Les 2 ordinateurs peuvent communiquer entre eux."
       },
-      docs: [
-        { label: "Fiche descriptive de la mission", file: "docs/e6-01-fiche-descriptive.docx", type: "DOCX" },
-        { label: "Instaurer la communication entre deux VLANs distincts", file: "docs/e6-01-cisco-2-vlans.pdf", type: "PDF" }
-      ]
+      docs: [{ label: "Fiche descriptive de la mission", file: "docs/e6-01-fiche-descriptive.docx", type: "DOCX" }]
     },
     {
       id: "E6-02",

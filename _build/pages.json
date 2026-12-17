@@ -31,7 +31,7 @@
     "pager": true,
     "label": "Épreuve E5",
     "title": "E5 · Support et mise à disposition de services informatiques · Bilal Berdjeghloul",
-    "desc": "Missions de l'épreuve E5 : switch L3 et Wi-Fi, Cisco WAN, redondance CARP pfSense, VLANs, intranet Apache, supervision Zabbix."
+    "desc": "Missions de l'épreuve E5 : switch L3 et Wi-Fi, Cisco WAN, redondance CARP pfSense, VLANs, partage SMB et accès SSH, supervision Zabbix."
   },
   {
     "file": "e6",
