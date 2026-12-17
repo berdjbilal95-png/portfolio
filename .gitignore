@@ -1,0 +1,11 @@
+# Systèmes
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Vercel
+.vercel
+
+# Éditeurs
+.vscode/
+.idea/

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 · Destination injoignable · Bilal Berdjeghloul</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#070b10">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="section page-404">
+    <div class="container">
+      <div class="term term--cli">
+        <div class="term__bar">
+          <span class="term__dots"><i></i><i></i><i></i></span>
+          <span class="term__title">visiteur@bilal-portfolio: ~</span>
+        </div>
+<pre class="term__body"><span class="c-prompt">visiteur@bilal:~$</span> ping page-demandee
+PING page-demandee: 56 data bytes
+Request timeout for icmp_seq 0
+Request timeout for icmp_seq 1
+<span class="c-red">--- 2 paquets transmis, 0 reçu, 100 % de perte ---</span>
+
+<span class="c-prompt">visiteur@bilal:~$</span> traceroute page-demandee
+ 1  bilal-portfolio.gw    0.3 ms
+ 2  * * *
+ 3  <span class="c-red">!H  Destination Host Unreachable (erreur 404)</span>
+
+<span class="c-amber">La page demandée n'existe pas ou a été déplacée.</span>
+</pre>
+      </div>
+      <p class="hero__cta"><a class="btn btn--primary" href="/">← Retour à l'accueil</a></p>
+    </div>
+  </main>
+</body>
+</html>

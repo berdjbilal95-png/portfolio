@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bilal Berdjeghloul · Portfolio BTS SIO SISR · Systèmes &amp; Réseaux</title>
+  <meta name="description" content="Portfolio de Bilal Berdjeghloul, étudiant en BTS SIO option SISR à l'INSTA Paris : missions réseau (VLAN, switch L3, pfSense CARP, Zabbix), veille technologique et certifications.">
+  <meta name="author" content="Bilal Berdjeghloul">
+  <meta name="theme-color" content="#070b10">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Bilal Berdjeghloul · Administrateur systèmes &amp; réseaux en devenir">
+  <meta property="og:description" content="BTS SIO SISR : VLAN, routage inter-VLAN, pfSense CARP, supervision Zabbix, certifications Cisco.">
+  <meta property="og:image" content="/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script src="/js/data.js" defer></script>
+  <script src="/js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Aller au contenu</a>
+
+  <!-- Séquence de démarrage (une fois par session, désactivée si mouvement réduit) -->
+  <div class="boot" id="boot" aria-hidden="true">
+    <pre class="boot__log" id="bootLog"></pre>
+    <button class="boot__skip" id="bootSkip" type="button">Passer &rarr;</button>
+  </div>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="#accueil" aria-label="Retour en haut">
+        <span class="prompt-user">bilal</span><span class="prompt-sep">@</span><span class="prompt-host">sisr</span><span class="prompt-sep">:~$</span><span class="caret" aria-hidden="true"></span>
+      </a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Menu</span><span></span><span></span><span></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+        <a href="#profil">profil</a>
+        <a href="#competences">compétences</a>
+        <a href="#e5">E5</a>
+        <a href="#e6">E6</a>
+        <a href="#veille">veille</a>
+        <a href="#certifications">certifs</a>
+        <a href="#console" class="nav__cta">console</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============================== HERO ============================== -->
+    <section class="hero" id="accueil">
+      <canvas class="hero__net" id="netCanvas" aria-hidden="true"></canvas>
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <p class="eyebrow"><span class="dot dot--up"></span> BTS SIO · option SISR · 2ème année</p>
+          <h1 class="hero__title">Bilal<br><span class="grad">Berdjeghloul</span></h1>
+          <p class="hero__role">Administrateur systèmes &amp; réseaux <span class="hl">en devenir</span></p>
+          <p class="hero__lead">
+            Je configure, sécurise et supervise des infrastructures&nbsp;: VLANs et routage inter-VLAN,
+            commutation de niveau&nbsp;3, haute disponibilité pfSense avec CARP, supervision Zabbix.
+            Étudiant à l'INSTA Paris.
+          </p>
+          <div class="hero__cta">
+            <a class="btn btn--primary" href="#e5">Voir mes missions</a>
+            <a class="btn btn--ghost" href="#console"><span class="mono">&gt;_</span> Ouvrir la console</a>
+          </div>
+        </div>
+
+        <div class="term term--hero" aria-label="Terminal de présentation">
+          <div class="term__bar">
+            <span class="term__dots"><i></i><i></i><i></i></span>
+            <span class="term__title">ssh bilal@portfolio</span>
+          </div>
+          <pre class="term__body" id="heroTerm" aria-live="off"></pre>
+        </div>
+      </div>
+
+      <div class="container">
+        <ul class="stats" id="stats">
+          <li><strong data-count="projects">0</strong><span>missions documentées</span></li>
+          <li><strong data-count="certs">0</strong><span>certifications</span></li>
+          <li><strong data-count="docs">0</strong><span>documents techniques</span></li>
+          <li><strong data-count="age">0</strong><span>ans</span></li>
+        </ul>
+      </div>
+      <a class="scroll-hint" href="#profil" aria-label="Descendre vers le profil"><span></span></a>
+    </section>
+
+    <!-- ============================== PROFIL ============================== -->
+    <section class="section" id="profil">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$ cat</span> profil.txt</p>
+          <h2>Qui je suis</h2>
+        </header>
+
+        <div class="profile reveal">
+          <article class="card profile__about">
+            <h3 class="card__title">Bienvenue sur mon portfolio professionnel</h3>
+            <p>
+              Ce portfolio regroupe l'ensemble de mes travaux, projets et réalisations professionnelles.
+              Vous y trouverez une présentation détaillée de mes compétences et de mon parcours.
+            </p>
+            <p>
+              Né le 20&nbsp;février 2006, je suis actuellement en <strong>deuxième année de BTS SIO option SISR</strong>
+              (Services Informatiques aux Organisations · Solutions d'Infrastructure, Systèmes et Réseaux).
+            </p>
+            <p>
+              Diplômé d'un Baccalauréat général, j'ai choisi de m'orienter vers l'informatique pour allier
+              ma passion pour les technologies et mon goût pour la résolution de problèmes techniques.
+            </p>
+            <div class="doc-row" data-doc="ficheSituation"></div>
+          </article>
+
+          <aside class="card profile__id" aria-label="Fiche d'identité">
+            <div class="id__head">
+              <div class="avatar" aria-hidden="true">BB</div>
+              <div>
+                <p class="id__name">Bilal Berdjeghloul</p>
+                <p class="id__status"><span class="dot dot--up"></span> en formation · INSTA Paris</p>
+              </div>
+            </div>
+            <dl class="kv">
+              <div><dt>âge</dt><dd><span data-age>20</span> ans</dd></div>
+              <div><dt>formation</dt><dd>BTS SIO option SISR, 2ème année</dd></div>
+              <div><dt>école</dt><dd>INSTA Paris, 75005</dd></div>
+              <div><dt>spécialité</dt><dd>Infrastructure, systèmes et réseaux</dd></div>
+            </dl>
+          </aside>
+        </div>
+
+        <div class="split reveal">
+          <div>
+            <h3 class="sub">Mon parcours</h3>
+            <ol class="timeline">
+              <li class="timeline__item timeline__item--now">
+                <p class="timeline__tag">Formation actuelle</p>
+                <p class="timeline__title">BTS SIO option SISR, 2ème année</p>
+                <p class="timeline__meta">INSTA Paris (75005) · Spécialisation en infrastructure, systèmes et réseaux</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__tag">Diplôme</p>
+                <p class="timeline__title">Baccalauréat général</p>
+                <p class="timeline__meta">Lycée Romain Rolland, Goussainville (95190)</p>
+              </li>
+            </ol>
+          </div>
+          <div>
+            <h3 class="sub">Mes objectifs</h3>
+            <p class="muted">Durant ma formation, je développe mes compétences dans les domaines suivants&nbsp;:</p>
+            <ul class="services">
+              <li><span class="svc__name">Administration des systèmes et réseaux</span><span class="svc__state">running</span></li>
+              <li><span class="svc__name">Gestion du patrimoine informatique</span><span class="svc__state">running</span></li>
+              <li><span class="svc__name">Support et assistance aux utilisateurs</span><span class="svc__state">running</span></li>
+              <li><span class="svc__name">Développement d'applications</span><span class="svc__state">running</span></li>
+              <li><span class="svc__name">Cybersécurité</span><span class="svc__state">running</span></li>
+            </ul>
+            <p class="muted small">Ce portfolio a pour vocation de présenter l'ensemble de mes travaux, projets et compétences acquises tout au long de mon parcours en BTS SIO.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== COMPÉTENCES ============================== -->
+    <section class="section section--alt" id="competences">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">#</span> show running-config</p>
+          <h2>Compétences techniques</h2>
+          <p class="section__intro">Aucune jauge inventée&nbsp;: chaque compétence renvoie à la mission ou à la certification qui la prouve.</p>
+        </header>
+
+        <div class="skills">
+          <article class="skill-group reveal" data-color="cyan">
+            <h3><span class="skill-group__icon" aria-hidden="true">⇄</span> Réseau</h3>
+            <ul>
+              <li><span>VLAN &amp; routage inter-VLAN</span><span class="proofs" data-proofs="E5-02,E5-04,E6-01"></span></li>
+              <li><span>Commutation de niveau 3</span><span class="proofs" data-proofs="E5-01,E5-02"></span></li>
+              <li><span>Équipements Cisco</span><span class="proofs" data-proofs="E5-02,E5-04,E6-01"></span></li>
+              <li><span>Wi-Fi en entreprise</span><span class="proofs" data-proofs="E5-01"></span></li>
+              <li><span>Câblage</span><span class="proofs" data-proofs="E6-01"></span></li>
+              <li><span>Adressage IPv4 / IPv6</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+          <article class="skill-group reveal" data-color="red">
+            <h3><span class="skill-group__icon" aria-hidden="true">⛨</span> Sécurité</h3>
+            <ul>
+              <li><span>Pare-feu pfSense</span><span class="proofs" data-proofs="E5-03"></span></li>
+              <li><span>Haute disponibilité (CARP)</span><span class="proofs" data-proofs="E5-03"></span></li>
+              <li><span>Audit de sécurité (Kali Linux)</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span>Analyse de risques EBIOS RM</span><span class="proofs" data-proofs="CERT"></span></li>
+              <li><span>Fondamentaux de la cybersécurité</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+          <article class="skill-group reveal" data-color="amber">
+            <h3><span class="skill-group__icon" aria-hidden="true">▣</span> Systèmes &amp; services</h3>
+            <ul>
+              <li><span>Serveur web Apache / intranet</span><span class="proofs" data-proofs="E5-05"></span></li>
+              <li><span>Virtualisation VMware Workstation</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span>Linux</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span>Windows</span><span class="proofs" data-proofs="E6-02"></span></li>
+            </ul>
+          </article>
+          <article class="skill-group reveal" data-color="green">
+            <h3><span class="skill-group__icon" aria-hidden="true">◉</span> Supervision</h3>
+            <ul>
+              <li><span>Zabbix</span><span class="proofs" data-proofs="E5-06"></span></li>
+              <li><span>SNMP &amp; MIB</span><span class="proofs" data-proofs="E5-06"></span></li>
+              <li><span>Test &amp; dépannage de la connectivité</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== E5 ============================== -->
+    <section class="section" id="e5">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$ ls</span> ~/missions/E5</p>
+          <h2><span class="badge-exam">E5</span> Support et mise à disposition de services informatiques</h2>
+          <p class="section__intro">
+            Cette section présente mes réalisations et compétences liées à la gestion du patrimoine informatique
+            et au support des utilisateurs.
+          </p>
+        </header>
+
+        <div class="block-skills reveal">
+          <p class="block-skills__title">Compétences de l'épreuve (bloc&nbsp;1)</p>
+          <ul class="chips" id="e5Skills"></ul>
+        </div>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les missions E5">
+          <button class="filter is-active" type="button" data-filter="all">Toutes</button>
+          <button class="filter" type="button" data-filter="reseau">Réseau</button>
+          <button class="filter" type="button" data-filter="securite">Sécurité</button>
+          <button class="filter" type="button" data-filter="systeme">Systèmes &amp; services</button>
+          <button class="filter" type="button" data-filter="supervision">Supervision</button>
+        </div>
+
+        <div class="projects" id="e5Projects"></div>
+
+        <p class="note reveal">
+          <span class="mono">i</span> Chaque dossier de mission regroupe la documentation technique, les rapports d'activité et les tableaux de bord.
+        </p>
+      </div>
+    </section>
+
+    <!-- ============================== E6 ============================== -->
+    <section class="section section--alt" id="e6">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$ ls</span> ~/missions/E6</p>
+          <h2><span class="badge-exam">E6</span> Administration des systèmes et des réseaux</h2>
+          <p class="section__intro">
+            Cette section présente mes compétences en administration des systèmes et des réseaux,
+            à travers des missions concrètes réalisées en option SISR.
+          </p>
+        </header>
+
+        <div class="block-skills reveal">
+          <p class="block-skills__title">Compétences de l'épreuve (bloc&nbsp;2, option SISR)</p>
+          <ul class="chips" id="e6Skills"></ul>
+        </div>
+
+        <div class="projects projects--wide" id="e6Projects"></div>
+      </div>
+    </section>
+
+    <!-- ============================== VEILLE ============================== -->
+    <section class="section" id="veille">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$ tail -f</span> /var/log/veille.log</p>
+          <h2>Veille technologique</h2>
+          <p class="section__intro">Cette section documente ma veille technologique et mon suivi des évolutions du secteur informatique.</p>
+        </header>
+
+        <article class="veille reveal">
+          <div class="veille__fiber" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="veille__content">
+            <p class="eyebrow"><span class="dot dot--up"></span> Sujet de veille</p>
+            <h3 class="veille__title" id="veilleTitle"></h3>
+            <div class="veille__axes">
+              <div class="axis"><span class="axis__n">01</span><p class="axis__t">Déploiement</p><p class="axis__d">L'avancée du raccordement en fibre optique sur le territoire.</p></div>
+              <div class="axis"><span class="axis__n">02</span><p class="axis__t">Fin du cuivre</p><p class="axis__d">La fermeture progressive du réseau téléphonique cuivre historique.</p></div>
+              <div class="axis"><span class="axis__n">03</span><p class="axis__t">Nouvelles générations</p><p class="axis__d">Les évolutions technologiques de la fibre pour monter en débit.</p></div>
+            </div>
+            <h4 class="sub sub--sm">Objectifs de la veille</h4>
+            <p class="muted">La veille technologique me permet de&nbsp;:</p>
+            <ul class="check">
+              <li>Rester informé des dernières innovations et tendances</li>
+              <li>Anticiper les évolutions du secteur</li>
+              <li>Identifier de nouvelles opportunités et solutions</li>
+            </ul>
+            <div class="doc-row" data-doc="veille"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== CERTIFICATIONS ============================== -->
+    <section class="section section--alt" id="certifications">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$ openssl</span> verify certs/*</p>
+          <h2>Certifications</h2>
+          <p class="section__intro">L'ensemble de mes certifications et qualifications obtenues tout au long de mon parcours. Cliquez sur une carte pour afficher le certificat.</p>
+        </header>
+
+        <div class="filters reveal" role="group" aria-label="Filtrer les certifications">
+          <button class="filter is-active" type="button" data-cert-filter="all">Toutes <span class="count" data-cert-count="all"></span></button>
+          <button class="filter" type="button" data-cert-filter="reseau">Réseau &amp; cybersécurité <span class="count" data-cert-count="reseau"></span></button>
+          <button class="filter" type="button" data-cert-filter="ia">Intelligence artificielle <span class="count" data-cert-count="ia"></span></button>
+        </div>
+
+        <div class="certs" id="certs"></div>
+      </div>
+    </section>
+
+    <!-- ============================== CONSOLE ============================== -->
+    <section class="section" id="console">
+      <div class="container">
+        <header class="section__head reveal">
+          <p class="section__cmd"><span class="mono">$</span> ssh visiteur@bilal-portfolio</p>
+          <h2>Console interactive</h2>
+          <p class="section__intro">Explorez le portfolio comme un équipement réseau. Tapez <kbd>help</kbd> pour commencer · <kbd>Tab</kbd> pour compléter · <kbd>↑</kbd> <kbd>↓</kbd> pour l'historique.</p>
+        </header>
+
+        <div class="term term--cli reveal" id="cli">
+          <div class="term__bar">
+            <span class="term__dots"><i></i><i></i><i></i></span>
+            <span class="term__title">visiteur@bilal-portfolio: ~</span>
+          </div>
+          <div class="term__body cli__out" id="cliOut" role="log" aria-live="polite"></div>
+          <form class="cli__form" id="cliForm" autocomplete="off">
+            <label for="cliInput" class="cli__prompt"><span class="prompt-user">visiteur</span>@<span class="prompt-host">bilal</span>:~$</label>
+            <input class="cli__input" id="cliInput" type="text" spellcheck="false" autocapitalize="off" aria-label="Commande">
+          </form>
+          <div class="cli__suggest" id="cliSuggest" aria-label="Commandes suggérées"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== CONTACT ============================== -->
+    <section class="section section--alt section--contact" id="contact">
+      <div class="container contact reveal">
+        <p class="section__cmd"><span class="mono">$ ping</span> bilal</p>
+        <h2>Me contacter</h2>
+        <p class="section__intro">Une question sur une mission, un document ou une opportunité à me proposer&nbsp;? Envoyez une requête, je réponds.</p>
+        <div class="contact__links" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p><span class="dot dot--up"></span> Tous les services sont opérationnels · © <span id="year">2026</span> Bilal Berdjeghloul</p>
+      <p class="muted">Site statique HTML / CSS / JS · Hébergé sur Vercel</p>
+    </div>
+  </footer>
+
+  <!-- Visionneuse de certificats -->
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+    <div class="lightbox__inner">
+      <header class="lightbox__head">
+        <div>
+          <p class="lightbox__issuer" id="lbIssuer"></p>
+          <h3 id="lbTitle"></h3>
+        </div>
+        <button class="lightbox__close" id="lbClose" type="button" aria-label="Fermer">×</button>
+      </header>
+      <img class="lightbox__img" id="lbImg" alt="">
+      <ul class="lightbox__details" id="lbDetails"></ul>
+      <footer class="lightbox__nav">
+        <button class="btn btn--ghost btn--sm" id="lbPrev" type="button">&larr; Précédent</button>
+        <span class="mono muted" id="lbPos"></span>
+        <button class="btn btn--ghost btn--sm" id="lbNext" type="button">Suivant &rarr;</button>
+      </footer>
+    </div>
+  </dialog>
+
+  <noscript>
+    <p class="noscript">JavaScript est désactivé : les missions et certifications ne peuvent pas s'afficher. Consultez la <a href="https://stingy-zone-344.notion.site/Portfolio-72abb309fe904f0c87412030e10edf02">version Notion</a>.</p>
+  </noscript>
+</body>
+</html>
