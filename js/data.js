@@ -3,7 +3,7 @@
    -------------------------------------------------------------------------
    Pour ajouter une mission, une certification ou un lien de contact,
    modifie UNIQUEMENT ce fichier. Le reste du site se met à jour tout seul
-   (cartes, compteurs, console interactive, filtres...).
+   (cartes, compteurs, filtres, progression de lecture...).
    ========================================================================= */
 
 window.PORTFOLIO = {

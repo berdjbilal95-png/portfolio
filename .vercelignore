@@ -1,0 +1,3 @@
+# Sources du générateur de pages : inutiles en production
+_build
+README.md

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{TITLE}}</title>
+  <meta name="description" content="{{DESC}}">
+  <meta name="author" content="Bilal Berdjeghloul">
+  <meta name="robots" content="{{ROBOTS}}">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Portfolio de Bilal Berdjeghloul">
+  <meta property="og:title" content="{{TITLE}}">
+  <meta property="og:description" content="{{DESC}}">
+  <meta property="og:image" content="/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Autorisation des transitions entre pages : inline pour arriver avec le HTML.
+       Ne pas modifier sans recalculer son empreinte SHA-256 dans vercel.json (CSP). -->
+  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <link rel="expect" href="#main" blocking="render">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script src="/js/data.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script type="speculationrules">
+  {
+    "prerender": [{
+      "where": { "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": "/docs/*" } },
+        { "not": { "href_matches": "/assets/*" } }
+      ] },
+      "eagerness": "moderate"
+    }]
+  }
+  </script>
+</head>
+<body data-page="{{PAGE}}">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="/" aria-label="Accueil : portfolio de Bilal Berdjeghloul">
+        <span class="nav__dot" aria-hidden="true"></span>Bilal Berdjeghloul
+      </a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Menu</span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+        <a href="/profil"{{CUR:profil}}>À propos</a>
+        <a href="/competences"{{CUR:competences}}>Compétences</a>
+        <a href="/e5"{{CUR:e5}}>E5</a>
+        <a href="/e6"{{CUR:e6}}>E6</a>
+        <a href="/veille"{{CUR:veille}}>Veille</a>
+        <a href="/certifications"{{CUR:certifications}}>Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+{{BODY}}
+{{PAGER}}
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <p class="footer__name">Portfolio de Bilal Berdjeghloul</p>
+        <p>BTS SIO option SISR · INSTA Paris</p>
+        <p>Paris 5e (75005)</p>
+        <div class="footer__contact" id="contactLinks" hidden></div>
+      </div>
+      <nav class="footer__map" aria-label="Plan du site">
+        <p class="footer__title">Plan du site</p>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/profil">À propos</a></li>
+          <li><a href="/competences">Compétences</a></li>
+          <li><a href="/e5">Épreuve E5</a></li>
+          <li><a href="/e6">Épreuve E6</a></li>
+          <li><a href="/veille">Veille technologique</a></li>
+          <li><a href="/certifications">Certifications</a></li>
+        </ul>
+      </nav>
+      <div class="footer__notion">
+        <p class="footer__title">Version d'origine</p>
+        <a class="footer__link" href="https://stingy-zone-344.notion.site/Portfolio-72abb309fe904f0c87412030e10edf02" target="_blank" rel="noopener">Portfolio Notion ↗</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Bilal Berdjeghloul</p>
+      <p>Conçu et développé à la main, sans framework.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">JavaScript est désactivé : certains contenus ne peuvent pas s'afficher. Consultez la <a href="https://stingy-zone-344.notion.site/Portfolio-72abb309fe904f0c87412030e10edf02">version Notion</a>.</p>
+  </noscript>
+</body>
+</html>

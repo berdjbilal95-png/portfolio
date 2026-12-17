@@ -1,0 +1,71 @@
+[
+  {
+    "file": "index",
+    "nav": "accueil",
+    "cwd": "",
+    "title": "Bilal Berdjeghloul · Portfolio BTS SIO SISR · Systèmes &amp; Réseaux",
+    "desc": "Portfolio de Bilal Berdjeghloul, étudiant en BTS SIO option SISR à l'INSTA Paris : missions réseau (VLAN, switch L3, pfSense CARP, Zabbix), veille technologique et certifications."
+  },
+  {
+    "file": "profil",
+    "nav": "profil",
+    "cwd": "",
+    "pager": true,
+    "label": "À propos",
+    "title": "À propos · Bilal Berdjeghloul · BTS SIO SISR",
+    "desc": "Qui je suis : parcours, formation en BTS SIO option SISR à l'INSTA Paris et objectifs professionnels."
+  },
+  {
+    "file": "competences",
+    "nav": "competences",
+    "cwd": "",
+    "pager": true,
+    "label": "Compétences",
+    "title": "Compétences techniques · Bilal Berdjeghloul",
+    "desc": "Réseau, sécurité, systèmes et supervision : chaque compétence est reliée à la mission ou à la certification qui la prouve."
+  },
+  {
+    "file": "e5",
+    "nav": "e5",
+    "cwd": "",
+    "pager": true,
+    "label": "Épreuve E5",
+    "title": "E5 · Support et mise à disposition de services informatiques · Bilal Berdjeghloul",
+    "desc": "Missions de l'épreuve E5 : switch L3 et Wi-Fi, Cisco WAN, redondance CARP pfSense, VLANs, intranet Apache, supervision Zabbix."
+  },
+  {
+    "file": "e6",
+    "nav": "e6",
+    "cwd": "",
+    "pager": true,
+    "label": "Épreuve E6",
+    "title": "E6 · Administration des systèmes et des réseaux · Bilal Berdjeghloul",
+    "desc": "Missions de l'épreuve E6 (option SISR) : communication inter-VLAN Cisco et audit de sécurité sous VMware Workstation."
+  },
+  {
+    "file": "veille",
+    "nav": "veille",
+    "cwd": "",
+    "pager": true,
+    "label": "Veille technologique",
+    "title": "Veille technologique : la fibre optique en France · Bilal Berdjeghloul",
+    "desc": "Veille technologique sur la fibre optique en France : déploiement, fin du cuivre et nouvelles générations."
+  },
+  {
+    "file": "certifications",
+    "nav": "certifications",
+    "cwd": "",
+    "pager": true,
+    "label": "Certifications",
+    "title": "Certifications · Bilal Berdjeghloul",
+    "desc": "Certifications Cisco Networking Academy, EBIOS Risk Manager et Anthropic obtenues par Bilal Berdjeghloul."
+  },
+  {
+    "file": "404",
+    "nav": "404",
+    "cwd": "",
+    "robots": "noindex",
+    "title": "404 · Destination injoignable · Bilal Berdjeghloul",
+    "desc": "La page demandée n'existe pas ou a été déplacée."
+  }
+]

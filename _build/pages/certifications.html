@@ -1,0 +1,40 @@
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Certifications</p>
+        <h1 class="title-xl">Ce que j'ai validé</h1>
+        <p class="lead">L'ensemble de mes certifications et qualifications obtenues tout au long de mon parcours. Touchez une carte pour afficher le certificat.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="toolbar reveal">
+          <div class="seg" role="group" aria-label="Filtrer les certifications">
+            <button class="seg__btn is-active" type="button" data-cert-filter="all">Toutes <span class="count" data-cert-count="all"></span></button>
+            <button class="seg__btn" type="button" data-cert-filter="reseau">Réseau &amp; cybersécurité <span class="count" data-cert-count="reseau"></span></button>
+            <button class="seg__btn" type="button" data-cert-filter="ia">Intelligence artificielle <span class="count" data-cert-count="ia"></span></button>
+          </div>
+        </div>
+
+        <div class="certs" id="certs"></div>
+      </div>
+    </section>
+
+    <dialog class="lightbox" id="lightbox" aria-labelledby="lbTitle">
+      <div class="lightbox__inner">
+        <header class="lightbox__head">
+          <div>
+            <p class="lightbox__issuer" id="lbIssuer"></p>
+            <h2 id="lbTitle"></h2>
+          </div>
+          <button class="lightbox__close" id="lbClose" type="button" aria-label="Fermer">×</button>
+        </header>
+        <img class="lightbox__img" id="lbImg" alt="">
+        <ul class="lightbox__details" id="lbDetails"></ul>
+        <footer class="lightbox__nav">
+          <button class="btn btn--light btn--sm" id="lbPrev" type="button">← Précédent</button>
+          <span class="lightbox__pos" id="lbPos"></span>
+          <button class="btn btn--light btn--sm" id="lbNext" type="button">Suivant →</button>
+        </footer>
+      </div>
+    </dialog>

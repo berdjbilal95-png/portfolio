@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compétences techniques · Bilal Berdjeghloul</title>
+  <meta name="description" content="Réseau, sécurité, systèmes et supervision : chaque compétence est reliée à la mission ou à la certification qui la prouve.">
+  <meta name="author" content="Bilal Berdjeghloul">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="color-scheme" content="light">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:site_name" content="Portfolio de Bilal Berdjeghloul">
+  <meta property="og:title" content="Compétences techniques · Bilal Berdjeghloul">
+  <meta property="og:description" content="Réseau, sécurité, systèmes et supervision : chaque compétence est reliée à la mission ou à la certification qui la prouve.">
+  <meta property="og:image" content="/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Autorisation des transitions entre pages : inline pour arriver avec le HTML.
+       Ne pas modifier sans recalculer son empreinte SHA-256 dans vercel.json (CSP). -->
+  <style>@media (prefers-reduced-motion:no-preference){@view-transition{navigation:auto}}</style>
+  <link rel="expect" href="#main" blocking="render">
+
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&display=swap">
+  <link rel="stylesheet" href="/css/style.css">
+
+  <script src="/js/data.js" defer></script>
+  <script src="/js/main.js" defer></script>
+  <script type="speculationrules">
+  {
+    "prerender": [{
+      "where": { "and": [
+        { "href_matches": "/*" },
+        { "not": { "href_matches": "/docs/*" } },
+        { "not": { "href_matches": "/assets/*" } }
+      ] },
+      "eagerness": "moderate"
+    }]
+  }
+  </script>
+</head>
+<body data-page="competences">
+  <a class="skip-link" href="#main">Aller au contenu</a>
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a class="nav__brand" href="/" aria-label="Accueil : portfolio de Bilal Berdjeghloul">
+        <span class="nav__dot" aria-hidden="true"></span>Bilal Berdjeghloul
+      </a>
+      <button class="nav__toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navLinks">
+        <span class="sr-only">Menu</span><span class="nav__bar"></span><span class="nav__bar"></span>
+      </button>
+      <nav class="nav__links" id="navLinks" aria-label="Navigation principale">
+        <a href="/profil">À propos</a>
+        <a href="/competences" aria-current="page">Compétences</a>
+        <a href="/e5">E5</a>
+        <a href="/e6">E6</a>
+        <a href="/veille">Veille</a>
+        <a href="/certifications">Certifications</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <p class="eyebrow">Stack technique</p>
+        <h1 class="title-xl">Compétences</h1>
+        <p class="lead">Aucune jauge inventée&nbsp;: chaque compétence renvoie à la mission ou à la certification qui la prouve. Touchez une référence pour l'ouvrir.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="stack">
+          <article class="stack__card reveal" data-category="reseau">
+            <header class="stack__head">
+              <span class="stack__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="2" width="6" height="5" rx="1"/><rect x="2" y="17" width="6" height="5" rx="1"/><rect x="16" y="17" width="6" height="5" rx="1"/><path d="M12 7v5M5 17v-3h14v3"/></svg></span>
+              <h2>Réseau</h2>
+            </header>
+            <ul class="stack__list">
+              <li><span class="stack__skill">VLAN &amp; routage inter-VLAN</span><span class="proofs" data-proofs="E5-02,E5-04,E6-01"></span></li>
+              <li><span class="stack__skill">Commutation de niveau 3</span><span class="proofs" data-proofs="E5-01,E5-02"></span></li>
+              <li><span class="stack__skill">Équipements Cisco</span><span class="proofs" data-proofs="E5-02,E5-04,E6-01"></span></li>
+              <li><span class="stack__skill">Wi-Fi en entreprise</span><span class="proofs" data-proofs="E5-01"></span></li>
+              <li><span class="stack__skill">Câblage</span><span class="proofs" data-proofs="E6-01"></span></li>
+              <li><span class="stack__skill">Adressage IPv4 / IPv6</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+          <article class="stack__card reveal" data-category="securite">
+            <header class="stack__head">
+              <span class="stack__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+              <h2>Sécurité</h2>
+            </header>
+            <ul class="stack__list">
+              <li><span class="stack__skill">Pare-feu pfSense</span><span class="proofs" data-proofs="E5-03"></span></li>
+              <li><span class="stack__skill">Haute disponibilité (CARP)</span><span class="proofs" data-proofs="E5-03"></span></li>
+              <li><span class="stack__skill">Audit de sécurité (Kali Linux)</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span class="stack__skill">Analyse de risques EBIOS RM</span><span class="proofs" data-proofs="CERT"></span></li>
+              <li><span class="stack__skill">Fondamentaux de la cybersécurité</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+          <article class="stack__card reveal" data-category="systeme">
+            <header class="stack__head">
+              <span class="stack__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><path d="M7 7h.01M7 17h.01"/></svg></span>
+              <h2>Systèmes &amp; services</h2>
+            </header>
+            <ul class="stack__list">
+              <li><span class="stack__skill">Serveur web Apache / intranet</span><span class="proofs" data-proofs="E5-05"></span></li>
+              <li><span class="stack__skill">Virtualisation VMware Workstation</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span class="stack__skill">Linux</span><span class="proofs" data-proofs="E6-02"></span></li>
+              <li><span class="stack__skill">Windows</span><span class="proofs" data-proofs="E6-02"></span></li>
+            </ul>
+          </article>
+          <article class="stack__card reveal" data-category="supervision">
+            <header class="stack__head">
+              <span class="stack__ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4l3-7 4 14 3-7h4"/></svg></span>
+              <h2>Supervision</h2>
+            </header>
+            <ul class="stack__list">
+              <li><span class="stack__skill">Zabbix</span><span class="proofs" data-proofs="E5-06"></span></li>
+              <li><span class="stack__skill">SNMP &amp; MIB</span><span class="proofs" data-proofs="E5-06"></span></li>
+              <li><span class="stack__skill">Test &amp; dépannage de la connectivité</span><span class="proofs" data-proofs="CERT"></span></li>
+            </ul>
+          </article>
+        </div>
+        <p class="legend reveal">Les références <strong>E5-xx</strong> et <strong>E6-xx</strong> ouvrent la mission correspondante&nbsp;; <strong>Certif.</strong> ouvre les certifications.</p>
+      </div>
+    </section>
+    <nav class="pager container" aria-label="Pages voisines">
+      <a class="pager__link pager__link--prev" href="/profil"><span class="pager__dir">&larr; Pr&eacute;c&eacute;dent</span><span class="pager__label">À propos</span></a>
+      <a class="pager__link pager__link--next" href="/e5"><span class="pager__dir">Suivant &rarr;</span><span class="pager__label">Épreuve E5</span></a>
+    </nav>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__about">
+        <p class="footer__name">Portfolio de Bilal Berdjeghloul</p>
+        <p>BTS SIO option SISR · INSTA Paris</p>
+        <p>Paris 5e (75005)</p>
+        <div class="footer__contact" id="contactLinks" hidden></div>
+      </div>
+      <nav class="footer__map" aria-label="Plan du site">
+        <p class="footer__title">Plan du site</p>
+        <ul>
+          <li><a href="/">Accueil</a></li>
+          <li><a href="/profil">À propos</a></li>
+          <li><a href="/competences">Compétences</a></li>
+          <li><a href="/e5">Épreuve E5</a></li>
+          <li><a href="/e6">Épreuve E6</a></li>
+          <li><a href="/veille">Veille technologique</a></li>
+          <li><a href="/certifications">Certifications</a></li>
+        </ul>
+      </nav>
+      <div class="footer__notion">
+        <p class="footer__title">Version d'origine</p>
+        <a class="footer__link" href="https://stingy-zone-344.notion.site/Portfolio-72abb309fe904f0c87412030e10edf02" target="_blank" rel="noopener">Portfolio Notion ↗</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© <span id="year">2026</span> Bilal Berdjeghloul</p>
+      <p>Conçu et développé à la main, sans framework.</p>
+    </div>
+  </footer>
+
+  <noscript>
+    <p class="noscript">JavaScript est désactivé : certains contenus ne peuvent pas s'afficher. Consultez la <a href="https://stingy-zone-344.notion.site/Portfolio-72abb309fe904f0c87412030e10edf02">version Notion</a>.</p>
+  </noscript>
+</body>
+</html>
