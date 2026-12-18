@@ -13,8 +13,8 @@ Tant qu'il est absent, le bouton renvoie automatiquement vers la page Notion d'o
 | Mission E5 n°4 — Instaurer la communication entre deux vlans distincts.pdf | `e5-04-cisco-2-vlans.pdf` |
 | Compte-rendu E5 – Déploiement et sécurisation d'un partage SMB et d'un accès SSH.pdf | `e5-05-partage-smb-acces-ssh.pdf` |
 | Compte-rendu E5 – Supervision avec Zabbix, SNMP et MIB.pdf | `e5-06-supervision-zabbix-snmp.pdf` |
-| Fiche_descriptive_SISR_Mission_E6_N_1 (1).docx | `e6-01-fiche-descriptive.docx` |
-| Fiche_descriptive_SISR_E6_N2_Audit_securite_Windows_Kali_1.docx | `e6-02-fiche-descriptive-audit-securite.docx` |
+| Fiche_descriptive_SISR_Mission_E6_N_1 (1).docx (exporté en PDF) | `e6-01-fiche-descriptive.pdf` |
+| Fiche_descriptive_SISR_E6_N2_Audit_securite_Windows_Kali_1.docx (exporté en PDF) | `e6-02-fiche-descriptive-audit-securite.pdf` |
 | Veille_Technologique_Fibre.docx (exporté en PDF) | `veille-fibre-optique.pdf` |
 
 > Astuce : un jury ou un recruteur ouvre un PDF directement dans son navigateur, alors qu'un DOCX se télécharge.

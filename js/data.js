@@ -115,7 +115,7 @@ window.PORTFOLIO = {
         ],
         resultats: "Les 2 ordinateurs peuvent communiquer entre eux."
       },
-      docs: [{ label: "Fiche descriptive de la mission", file: "docs/e6-01-fiche-descriptive.docx", type: "DOCX" }]
+      docs: [{ label: "Fiche descriptive de la mission", file: "docs/e6-01-fiche-descriptive.pdf", type: "PDF" }]
     },
     {
       id: "E6-02",
@@ -124,7 +124,7 @@ window.PORTFOLIO = {
       title: "VMware Workstation : Linux",
       summary: "Audit de sécurité d'un poste Windows depuis Kali Linux, dans un environnement virtualisé sous VMware Workstation.",
       tags: ["VMware Workstation", "Kali Linux", "Windows", "Audit de sécurité"],
-      docs: [{ label: "Fiche descriptive : audit de sécurité Windows / Kali", file: "docs/e6-02-fiche-descriptive-audit-securite.docx", type: "DOCX" }]
+      docs: [{ label: "Fiche descriptive : audit de sécurité Windows / Kali", file: "docs/e6-02-fiche-descriptive-audit-securite.pdf", type: "PDF" }]
     }
   ],
 
