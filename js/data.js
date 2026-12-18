@@ -193,7 +193,7 @@ window.PORTFOLIO = {
 
   veille: {
     title: "La fibre optique en France : déploiement, fin du cuivre et nouvelles générations",
-    doc: { label: "Dossier de veille : la fibre optique", file: "docs/veille-fibre-optique.docx", type: "DOCX" }
+    doc: { label: "Dossier de veille : la fibre optique", file: "docs/veille-fibre-optique.pdf", type: "PDF" }
   },
 
   ficheSituation: { label: "Fiche de situation", file: "docs/fiche-de-situation.jpg", type: "JPG" }
